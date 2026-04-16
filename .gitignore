@@ -1,2 +1,33 @@
+# Секреты и окружение
 /.env
+.env
+.env.*
+!.env.example
+
+# Данные приложения (загрузки, отчёты, логи чатов)
 /storage
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# IDE / ОС
+.vscode/
+.idea/
+.cursor/
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
