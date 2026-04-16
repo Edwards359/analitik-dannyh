@@ -31,3 +31,6 @@ Thumbs.db
 # Логи и временные файлы
 *.log
 *.tmp
+
+# Учебные материалы
+/study_materials/
